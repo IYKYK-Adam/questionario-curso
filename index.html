@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Qual curso de Informática combina com você?</title>
+        <meta
+            name="description"
+            content="Questionário para descobrir qual curso da área de computação mais combina com o seu perfil."
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main class="app">
+            <section id="intro" class="tela ativa">
+                <p class="grupo">
+                    Ética, Sociedade e Legislação em Informática
+                </p>
+                <h1>Qual curso de Informática combina com você?</h1>
+                <p class="sub">
+                    Responda 12 perguntas rápidas e veja quais dos 14 cursos da
+                    área mais se encaixam no seu perfil.
+                </p>
+                <button class="btn" id="comecar">Começar o teste</button>
+                <p class="aviso">
+                    Teste orientativo, feito para o trabalho “Informática nas
+                    Universidades Públicas”.
+                </p>
+            </section>
+
+            <section id="quiz" class="tela">
+                <div class="topo">
+                    <span id="contador">Pergunta 1 de 12</span>
+                    <div class="barra"><div id="progresso"></div></div>
+                </div>
+                <h2 id="pergunta"></h2>
+                <div id="opcoes" class="opcoes"></div>
+                <button class="btn-link" id="voltar">Voltar</button>
+            </section>
+
+            <section id="resultado" class="tela">
+                <p class="grupo">Seu resultado</p>
+                <h2 id="r-titulo"></h2>
+                <p id="r-desc" class="sub"></p>
+                <div id="r-destaque" class="destaque"></div>
+                <h3>Outros cursos com afinidade</h3>
+                <div id="r-lista" class="lista"></div>
+                <details class="todos">
+                    <summary>Ver todos os 14 cursos</summary>
+                    <div id="r-todos" class="lista"></div>
+                </details>
+                <button class="btn" id="refazer">Refazer o teste</button>
+            </section>
+        </main>
+        <footer>
+            <p>
+                Integrantes: Maria Eduarda, Micael Soulivan, Victor Adam<br />Universidade
+                Federal de Sergipe
+            </p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
